@@ -1,0 +1,8 @@
+.. toctree::
+   :maxdepth: 3
+
+   whats_new
+   installation
+   basic_options
+   advanced_options
+   demo_config
